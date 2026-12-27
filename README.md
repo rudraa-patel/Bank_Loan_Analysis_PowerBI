@@ -110,7 +110,7 @@ PowerBi-bank-loan-analysis/
 │   ├── Overview.png             # Overview dashboard screenshot
 │   └── Details.png              # Details dashboard screenshot
 ├── Dataset/
-    └──financial_loan.csv       # Loan dataset 
+    └──financial_loan.csv        # Loan dataset 
 └── README.md                    # Project documentation
 ```
 
